@@ -1,13 +1,13 @@
 {
   "attijari-fcp-cea_TNILB0000035": {
-    "nav": 27.451,
-    "navDate": "2026-12-28",
-    "fetchedAt": "2026-12-28T18:46:34.830Z"
+    "nav": 27.569,
+    "navDate": "2026-12-29",
+    "fetchedAt": "2026-12-29T16:19:16.091Z"
   },
   "btk-sicav": {
-    "nav": 141.835,
-    "navDate": "2026-12-28",
-    "fetchedAt": "2026-12-28T18:46:34.830Z"
+    "nav": 141.855,
+    "navDate": "2026-12-29",
+    "fetchedAt": "2026-12-29T16:19:16.091Z"
   },
   "fcp-biat-epargne-actions_TNILB0000014": {
     "nav": 126.983,
@@ -20,9 +20,9 @@
     "fetchedAt": "2026-11-06T15:48:13.647Z"
   },
   "poste-obligataire-sicav-tanit_TNILB0000044": {
-    "nav": 162.765,
-    "navDate": "2026-12-28",
-    "fetchedAt": "2026-12-28T18:46:34.830Z"
+    "nav": 162.793,
+    "navDate": "2026-12-29",
+    "fetchedAt": "2026-12-29T16:19:16.091Z"
   },
   "tuniso-emiratie-sicav": {
     "nav": 122.631,
